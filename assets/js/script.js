@@ -1,0 +1,1 @@
+console.log('Erfolgsernährung static site loaded');
